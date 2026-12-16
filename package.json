@@ -6,7 +6,7 @@
   "homepage": "https://shazankk.github.io",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist -r https://github.com/shazankk/shazankk.github.io.git -b main",
     "lint": "eslint .",
