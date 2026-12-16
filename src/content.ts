@@ -176,8 +176,8 @@ export const roles: Role[] = [
     org: 'VEM Tooling',
     title: 'Full Stack Developer (intern)',
     place: 'Pune, India',
-    from: 'Feb 2019',
-    to: 'Feb 2022',
+    from: '2019',
+    to: '2020',
     points: [
       'Shipped a product-catalogue Android app under 1.5 MB to the Play Store.',
       'Built the company website and an inventory dashboard.',
