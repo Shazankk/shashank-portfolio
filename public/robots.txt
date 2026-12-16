@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shashankgoud.com/sitemap.xml
+Sitemap: https://shazankk.github.io/sitemap.xml
