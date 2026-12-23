@@ -78,6 +78,27 @@ export const projects: Project[] = [
     link: { href: 'https://herdtrail.com', label: 'herdtrail.com' },
   },
   {
+    id: 'tickmybill',
+    name: 'TickMyBill',
+    kind: 'My own product, live',
+    period: '2026',
+    summary:
+      'A free, private bill checker for homes and small businesses in Great Britain. It explains where the money goes, compares the bill with the average, adds it up again and writes a letter if something looks wrong.',
+    points: [
+      'Reads photos and PDFs of bills with OCR inside the browser, so a bill is never uploaded.',
+      'Covers energy, council tax, water, broadband, mobile, parking tickets and business bills. Every price and rule links to its official source, such as Ofgem.',
+      'Averages from bills people chose to share appear only once at least 20 bills back them, and businesses can read them through a keyed API.',
+      'Runs on Cloudflare’s free plan, with usage and storage caps enforced in code so it can never run up a bill.',
+    ],
+    stack: ['React', 'TypeScript', 'Cloudflare Workers', 'D1', 'tesseract.js', 'pdf.js', 'Playwright'],
+    readings: [
+      { value: '~600', label: 'automated tests' },
+      { value: '10', label: 'kinds of bill checked' },
+      { value: '£0', label: 'monthly running cost' },
+    ],
+    link: { href: 'https://tickmybill.com', label: 'tickmybill.com' },
+  },
+  {
     id: 'cavaliers',
     name: 'Colchester Cavaliers',
     kind: 'Cricket club platform, live',
